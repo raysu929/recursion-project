@@ -10,10 +10,11 @@ function fibs(n) {
   return array;
 }
 
-console.log(fibs(5));
+//console.log(fibs(5));
 
 // same function as above, but recursive.
 function fibsRec(n){
+   // console.log("This was printed recursively");
 if (n === 0) return [];
   if (n === 1) return [0];
     if (n === 2) return [0, 1];
@@ -23,4 +24,4 @@ if (n === 0) return [];
  return [...prev, next];
 }
 
-console.log(fibsRec(8));
+//console.log(fibsRec(8));
